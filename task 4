@@ -1,0 +1,10 @@
+public class Main {
+    public static void main(String[] args) {
+
+        String word = "Hello";
+        String phrase = "Java is fun";
+        String line = "This is a full line";
+        String text = "Learning programming step by step";
+
+    }
+}

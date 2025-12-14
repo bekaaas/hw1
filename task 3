@@ -1,0 +1,11 @@
+public class Main {
+    public static void main(String[] args) {
+
+        int currentYear = 3126;
+        int age = 8;
+        int birthYear = currentYear - age;
+
+        System.out.println(birthYear);
+
+    }
+}
